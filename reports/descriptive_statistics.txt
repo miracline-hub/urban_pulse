@@ -1,0 +1,15 @@
+URBAN PULSE - DESCRIPTIVE STATISTICS
+------------------------------------
+Total records: 99988
+Valid resolution records: 97947
+Mean: 463.58
+Median: 6.62
+Mode: [0.0]
+Minimum: 0.00
+Maximum: 55610.22
+Range: 55610.22
+Q1: 0.81
+Q2: 6.62
+Q3: 80.55
+Variance: 6988391.08
+Standard Deviation: 2643.56

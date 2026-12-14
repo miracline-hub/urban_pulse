@@ -1,0 +1,10 @@
+URBAN PULSE - OUTLIER ANALYSIS
+--------------------------------
+Valid records: 97947
+Q1: 0.81
+Q3: 80.55
+IQR: 79.75
+Lower limit: -118.81
+Upper limit: 200.18
+Number of outliers: 15004
+Outlier percentage: 15.32%

@@ -1,0 +1,59 @@
+URBAN PULSE - DATA CLEANING LOG V2
+----------------------------------
+Original rows: 100000
+Cleaned rows: 99988
+Duplicate IDs removed: 12
+Invalid date records flagged: 106
+Columns after cleaning: 51
+Missing values:
+unique_key                            0
+created_date                          0
+closed_date                        1935
+agency                                0
+agency_name                           0
+complaint_type                        0
+descriptor                         2346
+descriptor_2                      63918
+location_type                     13517
+incident_zip                       1346
+incident_address                   4091
+street_name                        4094
+address_type                      12627
+city                               5017
+status                                0
+resolution_description             3967
+resolution_action_updated_date      809
+community_board                     143
+council_district                   2320
+police_precinct                       0
+bbl                               11438
+borough                             143
+x_coordinate_state_plane           1820
+y_coordinate_state_plane           1819
+open_data_channel_type                0
+park_facility_name                   70
+park_borough                        143
+latitude                           1820
+longitude                          1820
+location                           1820
+cross_street_1                    26068
+cross_street_2                    26106
+facility_type                     98873
+intersection_street_1             34028
+intersection_street_2             34020
+landmark                          41336
+taxi_pick_up_location             99140
+vehicle_type                      98013
+due_date                          99783
+bridge_highway_name               99358
+bridge_highway_direction          99644
+road_ramp                         99752
+bridge_highway_segment            99360
+taxi_company_borough              99936
+invalid_date_flag                     0
+is_closed                             0
+resolution_hours                   2041
+created_year                          0
+created_month                         0
+created_weekday                       0
+created_hour                          0

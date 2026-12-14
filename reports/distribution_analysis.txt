@@ -1,0 +1,5 @@
+URBAN PULSE - DISTRIBUTION ANALYSIS
+-----------------------------------
+Valid records: 97947
+Skewness: 9.8573
+Distribution: Positively Skewed (Right-Skewed)
