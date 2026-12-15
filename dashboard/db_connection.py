@@ -14,10 +14,11 @@ def get_connection():
             password=st.secrets["tidb"]["password"],
             database=st.secrets["tidb"]["database"],
             charset="utf8mb4",
-            ssl={"ca": certifi.where()},
+            ssl_ca=certifi.where(),
             ssl_verify_cert=True,
             ssl_verify_identity=True,
-            connect_timeout=15
+            connect_timeout=30,
+            read_timeout=120
         )
         return connection
 
@@ -33,8 +34,7 @@ def load_data():
         return pd.DataFrame()
 
     try:
-        query = "SELECT * FROM service_requests"
-        df = pd.read_sql(query, connection)
+        df = pd.read_sql("SELECT * FROM service_requests", connection)
         return df
 
     except Exception as error:
@@ -43,4 +43,3 @@ def load_data():
 
     finally:
         connection.close()
-
