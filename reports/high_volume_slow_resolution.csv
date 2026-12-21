@@ -5,20 +5,20 @@ PAINT/PLASTER,1443,182.56555555555556,True,True,True
 DOOR/WINDOW,1120,322.11861111111114,True,True,True
 Missed Collection,1119,90.66027777777778,True,True,True
 WATER LEAK,960,267.8923611111111,True,True,True
-Damaged Tree,832,186.48430555555552,True,True,True
+Damaged Tree,832,186.48430555555555,True,True,True
 GENERAL,781,344.43638888888887,True,True,True
 Sidewalk Condition,731,231.64555555555555,True,True,True
 ELECTRIC,728,169.72541666666666,True,True,True
 Illegal Dumping,678,73.93138888888889,True,True,True
 FLOORING/STAIRS,606,284.0456944444444,True,True,True
 Building/Use,600,1557.97875,True,True,True
-Noise - Helicopter,574,2835.858055555556,True,True,True
+Noise - Helicopter,574,2835.8580555555554,True,True,True
 Maintenance or Facility,567,485.1,True,True,True
 Elevator,524,563.808888888889,True,True,True
 APPLIANCE,506,379.8952777777778,True,True,True
 Overgrown Tree/Branches,404,451.38722222222225,True,True,True
-New Tree Request,343,11851.264444444443,True,True,True
-For Hire Vehicle Complaint,320,1321.6287499999999,True,True,True
+New Tree Request,343,11851.264444444445,True,True,True
+For Hire Vehicle Complaint,320,1321.62875,True,True,True
 Illegal Parking,13652,1.1252777777777778,True,False,False
 Noise - Residential,12170,0.7766666666666666,True,False,False
 HEAT/HOT WATER,7426,43.04055555555556,True,False,False
@@ -47,9 +47,9 @@ Missed Collection (All Materials),427,49.63333333333333,True,False,False
 Dirty Conditions,392,53.11666666666667,True,False,False
 Obstruction,371,42.234722222222224,True,False,False
 Lead,370,39.6,True,False,False
-Drug Activity,368,0.3687499999999999,True,False,False
+Drug Activity,368,0.36875,True,False,False
 NonCompliance with Phased Reopening,341,21.098333333333333,True,False,False
-Sanitation Condition,325,27.433333333333337,True,False,False
+Sanitation Condition,325,27.433333333333334,True,False,False
 SAFETY,315,274.1411111111111,False,True,False
 Vendor Enforcement,308,0.4770833333333333,False,False,False
 Food Establishment,307,5798.565833333333,False,True,False
@@ -68,8 +68,8 @@ Lost Property,195,26.745555555555555,False,False,False
 Curb Condition,194,366.4572222222222,False,True,False
 Broken Parking Meter,184,63.67861111111111,False,False,False
 Illegal Fireworks,179,0.5047222222222222,False,False,False
-Street Sweeping Complaint,175,118.65666666666668,False,True,False
-Outdoor Dining,154,226.46680555555557,False,True,False
+Street Sweeping Complaint,175,118.65666666666667,False,True,False
+Outdoor Dining,154,226.46680555555554,False,True,False
 Electronics Waste Appointment,151,76.25,False,True,False
 Violation of Park Rules,147,0.8516666666666667,False,False,False
 Heat/Hot Water,143,73.67277777777778,False,True,False
@@ -84,22 +84,22 @@ Animal in a Park,122,1.4347222222222222,False,False,False
 Illegal Posting,119,54.343333333333334,False,False,False
 Illegal Tree Damage,119,523.5102777777778,False,True,False
 Emergency Response Team (ERT),113,132.7136111111111,False,True,False
-Drinking,112,0.9045833333333334,False,False,False
+Drinking,112,0.9045833333333333,False,False,False
 Street Sign - Missing,111,164.8411111111111,False,True,False
-Street Sign - Dangling,103,128.04416666666663,False,True,False
+Street Sign - Dangling,103,128.04416666666665,False,True,False
 Litter Basket Request,102,102.04069444444445,False,True,False
 Mobile Food Vendor,98,6210.5536111111105,False,True,False
-Smoking,91,20122.593333333338,False,True,False
+Smoking,91,20122.593333333334,False,True,False
 Water Maintenance,89,14.698055555555555,False,False,False
 Boilers,82,86.19041666666666,False,True,False
-Sanitation Worker or Vehicle Complaint,81,97.90166666666669,False,True,False
+Sanitation Worker or Vehicle Complaint,81,97.90166666666667,False,True,False
 Food Poisoning,75,32.765277777777776,False,False,False
 Other Enforcement,74,77.26666666666667,False,True,False
 Sewer Maintenance,69,8.898888888888889,False,False,False
 Noise - House of Worship,66,0.6476388888888889,False,False,False
 Smoking or Vaping,66,1439.0741666666668,False,True,False
 Unsanitary Animal Pvt Property,66,0.0,False,False,False
-Homeless Street Condition,62,0.3808333333333333,False,False,False
+Homeless Street Condition,62,0.38083333333333336,False,False,False
 Electrical,60,82.62083333333334,False,True,False
 Bike/Roller/Skate Chronic,53,0.4661111111111111,False,False,False
 Bus Stop Shelter Complaint,50,167.35361111111112,False,True,False
@@ -115,8 +115,8 @@ Paint/Plaster,36,93.97638888888889,False,True,False
 Dumpster Complaint,35,87.95027777777777,False,True,False
 Vaccine Mandate Non-Compliance,35,24.45277777777778,False,False,False
 Mass Gathering Complaint,34,3.3193055555555553,False,False,False
-Non-Residential Heat,34,20109.070138888892,False,True,False
-Urinating in Public,34,1.1549999999999998,False,False,False
+Non-Residential Heat,34,20109.07013888889,False,True,False
+Urinating in Public,34,1.155,False,False,False
 Water Leak,34,117.25486111111111,False,True,False
 School Maintenance,32,249.76944444444445,False,True,False
 Snow,31,152.75,False,True,False
@@ -126,7 +126,7 @@ Standing Water,29,0.0,False,False,False
 Unleashed Dog,28,0.0,False,False,False
 Cannabis Retailer,27,1158.9991666666667,False,True,False
 Litter Basket Complaint,26,47.567638888888894,False,False,False
-Lot Condition,25,2037.1605555555552,False,True,False
+Lot Condition,25,2037.1605555555554,False,True,False
 COVID-19 Non-essential Construction,24,0.0,False,False,False
 Door/Window,24,105.33180555555555,False,True,False
 Industrial Waste,24,2.9000000000000004,False,False,False
@@ -140,7 +140,7 @@ E-Scooter,16,57.37375,False,False,False
 Electric,15,136.91305555555556,False,True,False
 Investigations and Discipline (IAD),15,80.73277777777778,False,True,False
 Sweeping/Missed,15,95.1,False,True,False
-Vacant Lot,15,96.41666666666669,False,True,False
+Vacant Lot,15,96.41666666666667,False,True,False
 Derelict Bicycle,14,24.40833333333333,False,False,False
 AHV Inspection Unit,11,38.214166666666664,False,False,False
 General,11,137.98416666666665,False,True,False
@@ -164,11 +164,11 @@ Bike Rack Condition,5,1464.7325,False,True,False
 Bike/Roller/Skate,5,1.066111111111111,False,False,False
 Bridge Condition,5,64.09861111111111,False,False,False
 Hazardous Material,5,0.8072222222222222,False,False,False
-Incorrect Data,5,93.23861111111113,False,True,False
+Incorrect Data,5,93.23861111111111,False,True,False
 LinkNYC,5,263.98305555555555,False,True,False
-Uprooted Stump,5,2413.108055555555,False,True,False
+Uprooted Stump,5,2413.1080555555554,False,True,False
 Bench,4,120.27222222222221,False,True,False
-Poison Ivy,4,16131.794999999998,False,True,False
+Poison Ivy,4,16131.795,False,True,False
 Private School Vaccine Mandate Non-Compliance,4,24.564305555555556,False,False,False
 Storm,4,51.7,False,False,False
 Taxi Report,4,1275.9805555555556,False,True,False
@@ -178,7 +178,7 @@ Illegal Animal Sold,3,0.0,False,False,False
 Pet Shop,3,0.0,False,False,False
 Posting Advertisement,3,1.8333333333333333,False,False,False
 Recycling Enforcement,3,70.76666666666667,False,False,False
-Sweeping/Inadequate,3,22.933333333333337,False,False,False
+Sweeping/Inadequate,3,22.933333333333334,False,False,False
 Unstable Building,3,25.996944444444445,False,False,False
 X-Ray Machine/Equipment,3,39.56916666666667,False,False,False
 Animal Facility - No Permit,2,284.78763888888886,False,True,False
@@ -186,19 +186,19 @@ Cranes and Derricks,2,0.0,False,False,False
 DEP Street Condition,2,338.3558333333333,False,True,False
 Green Infrastructure,2,469.5875,False,True,False
 Private or Charter School Reopening,2,214.26722222222222,False,True,False
-Scaffold Safety,2,9.063333333333334,False,False,False
+Scaffold Safety,2,9.063333333333333,False,False,False
 Adopt-A-Basket,1,44015.86666666667,False,True,False
 Boiler,1,433.0425,False,True,False
-Collection Truck Noise,1,119.78333333333332,False,True,False
-Face Covering Violation,1,0.3872222222222222,False,False,False
+Collection Truck Noise,1,119.78333333333333,False,True,False
+Face Covering Violation,1,0.38722222222222225,False,False,False
 Green Taxi Report,1,801.5969444444445,False,True,False
 Highway Sign - Missing,1,307.435,False,True,False
 Lifeguard,1,339.8802777777778,False,True,False
 Municipal Parking Facility,1,88.49055555555556,False,True,False
-Pet Sale,1,430.4630555555556,False,True,False
+Pet Sale,1,430.46305555555557,False,True,False
 Public Payphone Complaint,1,413.7336111111111,False,True,False
 Recycling Basket Complaint,1,20.57111111111111,False,False,False
 Retailer Complaint,1,64.29916666666666,False,False,False
 Special Natural Area District (SNAD),1,350.86694444444447,False,True,False
 Tattooing,1,1440.3125,False,True,False
-Water Drainage,1,121.50611111111112,False,True,False
+Water Drainage,1,121.50611111111111,False,True,False

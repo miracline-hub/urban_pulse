@@ -133,20 +133,37 @@ SELECT
     upper_bound,
     (SELECT COUNT(*)
      FROM service_requests
-     WHERE resolution_hours > limits.upper_bound)
+     WHERE resolution_hours >= 0
+         AND resolution_hours > limits.upper_bound)
      AS outlier_count
 FROM limits;
 
--- 12. Resolution distribution statistics
+-- 12. Resolution distribution and skewness
+WITH valid AS (
+    SELECT resolution_hours
+    FROM service_requests
+    WHERE resolution_hours >= 0
+),
+stats AS (
+    SELECT
+        AVG(resolution_hours) AS mean_hours,
+        STDDEV_POP(resolution_hours) AS std_dev
+    FROM valid
+)
 SELECT
-    COUNT(resolution_hours) AS valid_records,
-    AVG(resolution_hours) AS mean_hours,
-    STDDEV_POP(resolution_hours) AS std_dev_hours,
-    MIN(resolution_hours) AS min_hours,
-    MAX(resolution_hours) AS max_hours
-FROM service_requests
-WHERE resolution_hours >= 0;
-
+    COUNT(*) AS valid_records,
+    s.mean_hours,
+    s.std_dev,
+    MIN(v.resolution_hours) AS min_hours,
+    MAX(v.resolution_hours) AS max_hours,
+    CASE
+        WHEN s.std_dev = 0 THEN NULL
+        ELSE AVG(POWER(v.resolution_hours - s.mean_hours, 3))
+             / POWER(s.std_dev, 3)
+    END AS skewness
+FROM valid v
+CROSS JOIN stats s
+GROUP BY s.mean_hours, s.std_dev;
 -- 13. Geographic concentration
 SELECT
     borough,
