@@ -1,6 +1,7 @@
 
 import streamlit as st
 import pandas as pd
+import matplotlib.pyplot as plt
 
 from db_connection import load_data
 
@@ -75,7 +76,20 @@ else:
 
         st.subheader("3. Resolution Time Boxplot")
 
-        st.box_chart(valid_data)
+        fig, ax = plt.subplots(figsize=(12, 3))
+
+        ax.boxplot(
+            valid_data.to_numpy(),
+            vert=False,
+            showfliers=True
+        )
+
+        ax.set_xlabel("Resolution Time (Hours)")
+        ax.set_title("IQR-Based Resolution Time Boxplot")
+        ax.grid(axis="x", alpha=0.3)
+
+        st.pyplot(fig)
+        plt.close(fig)
 
         st.markdown("---")
 
@@ -83,8 +97,13 @@ else:
 
         outlier_df = df.loc[
             outliers.index,
-            ["unique_key", "complaint_type", "agency",
-             "borough", "resolution_hours"]
+            [
+                "unique_key",
+                "complaint_type",
+                "agency",
+                "borough",
+                "resolution_hours"
+            ]
         ].sort_values(
             "resolution_hours",
             ascending=False
