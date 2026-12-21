@@ -33,8 +33,16 @@ https://urbanpulse-crujwwmdifbjp8ts82lbju.streamlit.app/
 https://github.com/miracline-hub/urban_pulse
 
 ### Dataset
-The project analyses NYC 311 service request data.
-The cleaned dataset contains approximately 100,000 records.
+The project uses NYC 311 Service Requests data obtained through the NYC Open Data API.
+
+- Target records: Approximately 100,000.
+- Actual raw records: 100,000.
+- Cleaned records: 99,988.
+- Duplicate records removed: 12.
+- Date range: 23 January 2020 to 2 December 2026.
+
+The extraction process uses monthly quota-based sampling to collect records across the selected period. This is a sample, not the complete NYC 311 dataset. Monthly sample counts should not be interpreted as actual monthly complaint volumes.
+
 Raw and cleaned datasets are not included in this public repository.
 
 ### Database
